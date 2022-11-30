@@ -9,7 +9,7 @@ _✔Een van de praatplaten is uitgewerkt in de vorm van een metafoor_<br>
 _✔Er duidelijk aandacht is besteed aan de tekening, lees: geen koffievlekken, gevouwen hoeken etc._<br>
 _✔De praatplaat genoeg informatie bevat om een gesprek te voeren over jouw ontwikkeling._<br>
 
-## Analyseren
+## Analyseren 🔍
 
 Voor de workshop "schets je ontwikkeling" heb ik op post it's punten van mijn persoonlijke ontwikkeling geschreven. Hierbij heb ik de volgende vragen gebruikt om antwoord op te geven. 
 * Wat ging er goed?
@@ -26,7 +26,7 @@ Hieronder zie je de schetsen van metaforen die bij mij opkwamen.
 <br>
 <img width="750" alt="een aantal geschetste ideëen" src="https://user-images.githubusercontent.com/112861180/203285246-dd158ae3-0a73-49cf-8117-ef2a6fb8dc7a.jpeg">
 
-## Ontwerpen
+## Ontwerpen ✏️
 
 Ik heb gekozen om de titel van mijn ontwikkeldocument te gebruiken. Om even te kijken hoe dat er op papier uit zou zien heb ik deze even in potlood opgeschreven.
 <br>
